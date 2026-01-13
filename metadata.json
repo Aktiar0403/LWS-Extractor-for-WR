@@ -1,0 +1,5 @@
+{
+  "name": "LWS Extractor",
+  "description": "A high-performance OCR tool for Last War leaderboards (Ranks 1-200). Extracts player names, alliances, and power levels with exact precision using the Gemini API.",
+  "requestFramePermissions": []
+}
